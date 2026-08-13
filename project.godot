@@ -1,0 +1,9 @@
+[application]
+
+config/name="Star Collector"
+config/features=PackedStringArray("4.3", "Forward+")
+run/main_scene="res://main.tscn"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
